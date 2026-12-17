@@ -1,5 +1,5 @@
-const CACHE = "travelgo-shell-v2";
-const DATA = "travelgo-data-v2";
+const CACHE = "travelgo-shell-v3";
+const DATA = "travelgo-data-v3";
 const API = "https://countries.dev/countries";
 const ASSETS = [
   "./", "./index.html", "./app.js", "./style.css",
@@ -10,7 +10,8 @@ const ASSETS = [
 self.addEventListener("install", event => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE);
-    await cache.addAll(ASSETS);
+    // HTTP önbelleğini atla: yeni sürümde dosyalar sunucudan taze alınır.
+    await cache.addAll(ASSETS.map(url => new Request(url, {cache:"reload"})));
     await self.skipWaiting();
   })());
 });

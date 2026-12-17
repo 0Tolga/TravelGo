@@ -38,4 +38,5 @@ Veri: [APICountries](https://www.apicountries.com/) · Bayraklar: [FlagCDN](http
 Föydeki `https://www.apicountries.com/countries` adresi artık `https://countries.dev/countries`
 adresine yönlendiriyor. Yönlendirme cevabında CORS izni olmadığı için tarayıcıdaki `fetch()` başarısız oluyordu.
 Bu yüzden uygulama doğrudan `https://countries.dev/countries` adresini kullanır (aynı JSON formatı, 250 kayıt).
-Service Worker önbellek adları da bu değişiklik için `v2` yapıldı.
+Service Worker önbellek adları `v3` yapıldı ve kurulumda dosyalar `cache: "reload"` ile sunucudan taze alınır
+(aksi halde yeni sürüm, tarayıcının HTTP önbelleğindeki eski dosyaları kaydedebiliyordu).
