@@ -33,3 +33,9 @@ Settings → Pages → Branch: `main`, klasör: `/ (root)` → Save.
 Birkaç dakika sonra `https://<kullanıcı-adı>.github.io/<repo-adı>/` adresinde yayına girer.
 
 Veri: [APICountries](https://www.apicountries.com/) · Bayraklar: [FlagCDN](https://flagcdn.com/)
+
+## Not: API adresi
+Föydeki `https://www.apicountries.com/countries` adresi artık `https://countries.dev/countries`
+adresine yönlendiriyor. Yönlendirme cevabında CORS izni olmadığı için tarayıcıdaki `fetch()` başarısız oluyordu.
+Bu yüzden uygulama doğrudan `https://countries.dev/countries` adresini kullanır (aynı JSON formatı, 250 kayıt).
+Service Worker önbellek adları da bu değişiklik için `v2` yapıldı.

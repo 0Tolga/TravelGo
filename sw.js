@@ -1,6 +1,6 @@
-const CACHE = "travelgo-shell-v1";
-const DATA = "travelgo-data-v1";
-const API = "https://www.apicountries.com/countries";
+const CACHE = "travelgo-shell-v2";
+const DATA = "travelgo-data-v2";
+const API = "https://countries.dev/countries";
 const ASSETS = [
   "./", "./index.html", "./app.js", "./style.css",
   "./manifest.webmanifest", "./vendor/bootstrap.min.css",

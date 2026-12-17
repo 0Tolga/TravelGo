@@ -1,5 +1,5 @@
 // 1. API, durum ve yardımcı fonksiyonlar
-const API = "https://www.apicountries.com/countries";
+const API = "https://countries.dev/countries";
 const $ = id => document.getElementById(id);
 let countries = [];
 let limit = 24;
